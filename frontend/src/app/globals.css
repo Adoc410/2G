@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --green: #1BAF72;
+  --green-dark: #158A5A;
+  --green-light: #E8F8F0;
+  --orange: #FF5722;
+  --orange-light: #FFF3EE;
+  --cream: #FAF6F2;
+  --text-dark: #1A1A1A;
+  --text-muted: #6B7280;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+}
+
+.afriassist-card {
+  @apply bg-white rounded-2xl shadow-sm border border-gray-100 p-5;
+}
+
+.btn-primary {
+  @apply bg-brand-green text-white px-6 py-3 rounded-full font-semibold
+         hover:bg-brand-green-dark active:scale-95 transition-all duration-150
+         disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-secondary {
+  @apply bg-brand-orange text-white px-6 py-3 rounded-full font-semibold
+         hover:opacity-90 active:scale-95 transition-all duration-150;
+}
+
+.btn-ghost {
+  @apply border-2 border-brand-green text-brand-green px-6 py-3 rounded-full font-semibold
+         hover:bg-brand-green-light active:scale-95 transition-all duration-150;
+}
+
+/* Mobile-first scrolling */
+.hide-scrollbar::-webkit-scrollbar { display: none; }
+.hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Chat bubble animations */
+.chat-bubble-enter {
+  animation: slideUp 0.3s ease-out;
+}
+
+/* Typing indicator dots */
+.typing-dot {
+  animation: typing 1.5s infinite;
+}
+.typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes typing {
+  0%, 60%, 100% { transform: translateY(0); }
+  30% { transform: translateY(-6px); }
+}

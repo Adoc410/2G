@@ -1,0 +1,10 @@
+.env
+tsconfig.json
+package.jason
+node_modules
+__pycache__
+{backend,frontend}
+__init__.py
+Lib
+site-packages
+pyvenv.cfg
